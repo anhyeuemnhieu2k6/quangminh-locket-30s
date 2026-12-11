@@ -23,17 +23,30 @@
       "camera_microphone_enabled",
       "microphone_enabled",
       "gold_member",
-      "gold_membership"
+      "gold_membership",
+      "camera_styles_enabled",
+      "camera_style_entry",
+      "camera_style_library",
+      "camera_style_gold_badge",
+      "camera_style_digicam",
+      "camera_style_point_and_shoot",
+      "camera_style_noir",
+      "camera_style_vhs",
+      "camera_style_disposable"
     ];
     var durationKeys = ["gold_max_duration", "goldMaxDuration", "max_video_duration", "video_max_duration"];
     boolKeys.forEach(function (key) { entries[key] = "true"; });
+    entries["camera_styles"] = "enabled";
+    entries["camera_styles_premium"] = "false";
     durationKeys.forEach(function (key) { entries[key] = "30.0"; });
 
     var desiredGates = {
       "camera_roll": "enabled",
       "longer_video": "enabled",
       "longerVideo": "enabled",
-      "video": "enabled"
+      "video": "enabled",
+      "camera_styles": "enabled",
+      "camera_styles_enabled": "enabled"
     };
     try {
       var fg = entries.feature_gates ? JSON.parse(entries.feature_gates) : {};
